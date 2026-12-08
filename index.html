@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="description" content="Explore Ashland County precincts and find Republican and Democratic county central committee members and published contacts.">
+  <title>Ashland County | Find Your Party Representatives</title>
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="vendor/leaflet.js"></script>
+  <script defer src="core.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="masthead"><a class="brand" href="./" aria-label="Ashland County precinct finder home"><span class="brand-icon" aria-hidden="true">A</span><span>Ashland County<span class="brand-small">OHIO · COMMUNITY CONNECTIONS</span></span></a><a class="quiet-link" href="sources.html" target="_blank" rel="noopener">About the data ↗</a></header>
+  <main>
+    <section class="intro"><p class="eyebrow">YOUR NEIGHBORHOOD. YOUR VOICE.</p><h1>Find your party representatives.</h1><p>Explore your precinct and connect with its Republican and Democratic <strong>county central committee members.</strong></p></section>
+    <div class="reference-note"><span aria-hidden="true">ⓘ</span><div><strong>2026 rosters · 2024 reference boundaries</strong><span>Boundary changes since 2024 are unverified. Confirm your current precinct with the <a href="https://lookup.boe.ohio.gov/vtrapp/ashland/pollfinder.aspx" target="_blank" rel="noopener">Board of Elections ↗</a>.</span></div></div>
+    <div class="workspace">
+      <aside class="sidebar">
+        <section class="search-panel" aria-labelledby="find-heading"><h2 id="find-heading">Start with your address</h2><form id="address-form"><label for="address">Street address, city and Ohio ZIP</label><div class="search-row"><input id="address" name="address" type="search" autocomplete="street-address" placeholder="142 W 2nd St, Ashland, OH 44805" maxlength="200" required aria-describedby="privacy-note"><button id="search-button" type="submit">Find precinct <span aria-hidden="true">→</span></button></div></form><p id="privacy-note" class="micro">On search, your address goes to the U.S. Census geocoder. This app does not save it. Matches are approximate.</p><div id="search-status" class="status" role="status" aria-live="polite"></div><div id="address-options" class="address-options"></div><div class="divider"><span>or explore a precinct</span></div><label for="precinct-select">Choose a precinct</label><select id="precinct-select" disabled><option value="">Loading precincts…</option></select></section>
+        <section id="representatives" class="representatives" aria-live="polite" aria-atomic="true"><div class="empty-state"><span class="empty-icon" aria-hidden="true">⌖</span><h2>A local connection starts here.</h2><p>Search an address, select a precinct, or click the map to see both parties’ committee members and available contact details.</p><p class="micro">Hover over a precinct for a quick preview. On a phone, tap it.</p></div></section>
+      </aside>
+      <section class="map-panel" aria-label="Interactive precinct map"><div class="map-toolbar"><div><span class="live-dot" aria-hidden="true"></span><strong>Explore Ashland County</strong><span id="map-count" class="micro">39 precincts</span></div><button id="reset-map" class="secondary" type="button" disabled>County view ⤢</button></div><div id="map" tabindex="0" role="region" aria-label="Ashland County precinct map. Use the precinct selector for a keyboard accessible alternative."></div><div class="map-caption"><span><i class="legend-box"></i> Precinct boundary</span><span>Hover to preview · Click to select</span></div><div id="map-error" role="status" class="map-error" hidden></div></section>
+    </div>
+    <footer><span>Independent constituent resource · <span id="updated-date">Updated December 8, 2026</span></span><a href="sources.html" target="_blank" rel="noopener">Sources, coverage &amp; corrections ↗</a></footer>
+  </main>
+  <noscript><p class="reference-note">JavaScript is required for the interactive map. <a href="https://lookup.boe.ohio.gov/vtrapp/ashland/pollfinder.aspx">Use the official precinct lookup.</a></p></noscript>
+</body>
+</html>
